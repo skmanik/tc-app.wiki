@@ -25,3 +25,5 @@ $ git push heroku secret-tunnel:master
 $ git checkout master
 $ git branch -D secret-tunnel
 ```
+
+* You'll have to manually re-add firebase-service-account.json and client/public/firebase-messaging-sw.js to your working directory.
